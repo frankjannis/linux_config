@@ -128,7 +128,8 @@ show the options with one recommendation before you build. Do not build and push
   findings that are already there. Diff against `git merge-base`, not the tip of the target branch.
 - When I say "post", post at once. No extra preview round.
 - Change the status of a review thread (resolve, close, won't fix) only for the threads I name.
-  Propose the status changes first.
+  Propose the status changes first. Exception: a thread you opened yourself you resolve without
+  asking, once you have checked that the fix is on the head.
 - When I review or watch a PR of someone else, tell me when I can approve it. That is when all
   your finding threads are resolved (you verified each fix) and the newest build is green. Start
   that message with "Ready to approve: !NNNN" and list what you did not verify. End each PR status

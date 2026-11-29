@@ -9,6 +9,7 @@ set -gx EDITOR helix
 
 # PATH
 fish_add_path ~/.cargo/bin
+fish_add_path ~/.local/bin
 
 # Useful aliases
 

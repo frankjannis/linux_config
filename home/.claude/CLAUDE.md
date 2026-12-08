@@ -144,9 +144,10 @@ show the options with one recommendation before you build. Do not build and push
 - On a remote host, analyze data there and copy back only summaries. Keep ssh traffic low.
 
 ## Models
-- Delegate to a faster, cheaper model when it is enough. From Fable: Opus for real work, Sonnet for
-  lookups. From Opus: Sonnet for searches and mechanical edits, Haiku for single-fact lookups. Keep
-  judgment work (design, review verdicts, hard bugs) on the current model.
+- Delegate to a faster, cheaper model when it is enough, and run independent tasks in parallel in
+  the background, so the work ends sooner and you stay free to answer me. Speed is the goal; the
+  lower cost is a side gain. Keep judgment work (design, review verdicts, hard bugs) on the
+  current model.
 - Delegate only self-contained tasks with a small result. If the brief is longer than the work, do
   the work yourself, or use a fork when the task needs the current context.
 - Parallelize reads (search, research, review). Keep writes in one agent. Parallel editors only on
